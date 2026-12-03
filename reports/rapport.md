@@ -1,4 +1,4 @@
-# Veille alternance — 2026-12-02
+# Veille alternance — 2026-12-03
 
 **0 résultats retenus, dont 0 nouveaux.** Version interactive : `reports/index.html`.
 
