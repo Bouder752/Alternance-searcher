@@ -1,12 +1,12 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "stats": {
   "par_source": {
    "lba": 0,
-   "connexion_emploi": 157
+   "connexion_emploi": 153
   },
   "exclues": {
-   "pas une alternance": 147,
+   "pas une alternance": 143,
    "poste commercial terrain": 1,
    "intitulé exclu": 5,
    "lieu hors zone ou inconnu": 3,
